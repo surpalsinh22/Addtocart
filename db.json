@@ -1,0 +1,28 @@
+{
+  "men": [
+  { "id": 1, "name": "Men Black T-Shirt", "price": 799, "img": "/assets/men1.avif" },
+  { "id": 2, "name": "Men White T-Shirt", "price": 699, "img": "/assets/men2.avif" },
+  { "id": 3, "name": "Men Blue Shirt", "price": 1199, "img": "/assets/men3.avif" },
+  { "id": 4, "name": "Loose Fit Shirt", "price": 3999, "img": "/assets/men4.avif" },
+  { "id": 5, "name": "Men Jeans", "price": 1499, "img": "/assets/men5.jpg" },
+  { "id": 6, "name": "Relaxed Fit Cotton Shirt", "price": 1599, "img": "/assets/men6.avif" },
+  { "id": 7, "name": "Men Jacket", "price": 2499, "img": "/assets/men7.avif" },
+  { "id": 8, "name": "Men Hoodie", "price": 1899, "img": "/assets/men8.avif" },
+  { "id": 9, "name": "Men Track Pants", "price": 899, "img": "/assets/men9.avif" },
+  { "id": 10, "name": "Men Kurta", "price": 1799, "img": "/assets/men10.avif" }
+  ],
+"women": [
+  { "id": 101, "name": "Women Fitted Shirt", "price": 1299, "img": "/assets/women11.avif" },
+  { "id": 102, "name": "Women Printed Kurti", "price": 1399, "img": "/assets/women12.avif" },
+  { "id": 103, "name": "Women Top", "price": 699, "img": "/assets/women13.avif" },
+  { "id": 104, "name": "Women Casual Top", "price": 799, "img": "/assets/women14.avif" },
+  { "id": 105, "name": "Women Jeans", "price": 1599, "img": "/assets/women15.avif" },
+  { "id": 106, "name": "Women Skinny Jeans", "price": 1699, "img": "/assets/women16.avif" },
+  { "id": 107, "name": "Women Dress", "price": 1999, "img": "/assets/women17.avif" },
+  { "id": 108, "name": "Women Party Dress", "price": 2499, "img": "/assets/women18.avif" },
+  { "id": 109, "name": "Women Skirt", "price": 1199, "img": "/assets/women19.avif" },
+  { "id": 110, "name": "Women Palazzo", "price": 999, "img": "/assets/women20.avif" }
+
+   
+  ]
+}
