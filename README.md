@@ -30,8 +30,6 @@ A modern frontend-focused e-commerce project built with **React.js**, **Tailwind
 
 > Replace with your deployed URL if available
 
-[Live Demo](https://<your-username>.github.io/Addtocart/)
-
----
+[Live Demo](https://surpalsinh22.github.io/Addtocart/)---
 
 ## Project Structure
