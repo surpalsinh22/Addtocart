@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Addtocart/static/css/main.0d231973.css",
+    "main.js": "/Addtocart/static/js/main.1cab40c7.js",
+    "static/js/453.39559974.chunk.js": "/Addtocart/static/js/453.39559974.chunk.js",
+    "index.html": "/Addtocart/index.html",
+    "main.0d231973.css.map": "/Addtocart/static/css/main.0d231973.css.map",
+    "main.1cab40c7.js.map": "/Addtocart/static/js/main.1cab40c7.js.map",
+    "453.39559974.chunk.js.map": "/Addtocart/static/js/453.39559974.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d231973.css",
+    "static/js/main.1cab40c7.js"
+  ]
+}
